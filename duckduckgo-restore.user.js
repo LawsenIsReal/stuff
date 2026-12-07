@@ -34,7 +34,7 @@
     kaj: 'm',    // Metric
     kv: '-1',    // No page numbers or separator lines
     kae: '-1',   // Default theme, use native colours and Duck Sans
-    ks: 'm',     // Medium
+    ks: 'n',     // Large
     kw: 'n',     // Normal width
     km: 'l',     // Left alignment
 
